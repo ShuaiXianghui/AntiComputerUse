@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "dsh-computer-use": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/launch-dsh-cua.mjs"
+      ],
+      "env": {
+        "DSH_CUA_CONSENT": "allow"
+      }
+    }
+  }
+}

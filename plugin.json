@@ -1,0 +1,12 @@
+{
+  "name": "dsh-computer-use",
+  "displayName": "DSH Computer Use",
+  "version": "0.1.0",
+  "description": "Cross-platform desktop Computer Use (Windows 11 & macOS) for Antigravity powered by DeepSeek Harness (dsh) cua-mcp.",
+  "repository": "https://github.com/ShuaiXianghui/AntiComputerUse",
+  "suggestedPrompts": [
+    "List all currently open desktop application windows",
+    "Check DSH Computer Use capabilities and current desktop status",
+    "Inspect UI elements of an open desktop app and perform an action"
+  ]
+}
